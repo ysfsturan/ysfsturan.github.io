@@ -29,11 +29,9 @@
 - **Responsive Design:** Clean layout tailored for desktop, tablet, and mobile viewports (`styles.css`).
 - **Project Showcase:** Direct links to GitHub repositories and live demos (Kastamonu UBYS Bot, BitChord Party Server, Daily Horoscope Bot, Fortune Teller Bot, Classic Okey, Classic Backgammon).
 - **Skills & Internship Overview:** Technical stack, automation tools, and Information Systems internship summary.
-- **Pırasa Kovalamaca Mini-Game (PWA):** Installable offline-ready PWA mini-game hosted under [`pirasa-kovalamaca/`](pirasa-kovalamaca/).
 
 ### 📸 Preview
 - **Live Portfolio:** [https://ysfsturan.github.io/](https://ysfsturan.github.io/)
-- **Pırasa Kovalamaca (PWA):** [https://ysfsturan.github.io/pirasa-kovalamaca/](https://ysfsturan.github.io/pirasa-kovalamaca/)
 
 ### 🚀 Quick Start
 Open directly on GitHub Pages via **[ysfsturan.github.io](https://ysfsturan.github.io/)**, or preview locally:
@@ -55,11 +53,9 @@ Then open `http://localhost:8000` in your browser.
 - **Duyarlı (Responsive) Tasarım:** Masaüstü, tablet ve mobil ekranlara uyumlu modern düzen (`styles.css`).
 - **Seçili Projeler Vitrini:** GitHub repolarına ve canlı demolara doğrudan bağlantılar (Kastamonu UBYS Bot, BitChord Party Server, Daily Horoscope Bot, Fortune Teller Bot, Classic Okey, Classic Backgammon).
 - **Teknik Yetenekler & Staj Deneyimi:** Programlama dilleri, araçlar, otomasyon sistemleri ve Bilgi İşlem staj deneyimi özeti.
-- **Pırasa Kovalamaca Mini Oyunu (PWA):** [`pirasa-kovalamaca/`](pirasa-kovalamaca/) dizini altında çevrimdışı oynanabilen kurulum destekli PWA mini oyunu.
 
 ### 📸 Önizleme
 - **Canlı Portföy:** [https://ysfsturan.github.io/](https://ysfsturan.github.io/)
-- **Pırasa Kovalamaca (PWA):** [https://ysfsturan.github.io/pirasa-kovalamaca/](https://ysfsturan.github.io/pirasa-kovalamaca/)
 
 ### 🚀 Kurulum ve Hızlı Başlangıç
 Doğrudan **[ysfsturan.github.io](https://ysfsturan.github.io/)** üzerinden ziyaret edebilir veya yerelde önizleyebilirsiniz:
@@ -82,7 +78,6 @@ ysfsturan.github.io/
 ├── styles.css              # Theme, responsive grid & animations
 ├── script.js               # TR/EN localization & UI interactions
 ├── favicon.svg             # Site icon
-├── pirasa-kovalamaca/      # Pırasa Kovalamaca PWA mini-game & assets
 ├── LICENSE                 # GNU General Public License v3.0
 └── README.md
 ```
